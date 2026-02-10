@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reutilizacion de Componentes Electronicos</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+        body {
+            background-color: #0d1117;
+            color: #e6edf3;
+        }
+        .navbar {
+            background-color: #161b22;
+        }
+        .hero {
+            background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+            url('https://i0.wp.com/aerzenlatam.com/wp-content/uploads/2023/05/reciclaje-de-aparatos-electronicos-aerzen.jpg?fit=750%2C500&ssl=1') center/cover no-repeat;
+            padding: 100px 20px;
+            border-radius: 15px;
+            margin-bottom: 40px;
+        }
+        .hero h1 {
+            font-size: 2.8rem;
+            font-weight: bold;
+        }
+        .section-box {
+            background-color: #161b22;
+            padding: 25px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 0 15px rgba(0,0,0,.4);
+            transition: transform .3s;
+        }
+        .section-box:hover {
+            transform: translateY(-5px);
+        }
+        .section-box img {
+            width: 100%;
+            max-width: 420px;
+            border-radius: 12px;
+            display: block;
+            margin: 15px auto 0;
+        }
+        .badge-custom {
+            background-color: #198754;
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark mb-4 px-3 shadow">
+    <a class="navbar-brand fw-bold text-success" href="#">RC Reutilizacion</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto gap-2">
+        </ul>
+    </div>
+</nav>
+
+<div class="container">
+
+    <section class="hero text-center text-white">
+        <h1>Reutilizacion de Componentes Electronicos</h1>
+        <p class="lead">Recupera, clasifica y da nueva vida a los componentes electronicos</p>
+        <span class="badge badge-custom">Economia Circular</span>
+    </section>
+
+    <section id="intro" class="section-box">
+        <h2>Introduccion</h2>
+        <p>La reutilizacion de componentes electronicos es una practica fundamental frente al crecimiento acelerado de los residuos tecnologicos en el mundo actual. Cada ano, millones de dispositivos electronicos quedan obsoletos o fuera de uso, generando un impacto negativo en el medio ambiente debido a la presencia de materiales contaminantes y dificiles de degradar.</p>
+        <p>Este proceso consiste en identificar, extraer y aprovechar componentes que aun se encuentran en buen estado funcional, como resistencias, condensadores, transistores y microchips, para darles una nueva aplicación en proyectos educativos, tecnicos o experimentales. De esta manera, se promueve el uso responsable de la tecnologia y se reduce la necesidad de fabricar nuevos componentes.</p>
+        <p>Ademas del beneficio ambiental, la reutilizacion electronica fortalece el aprendizaje practico, desarrolla habilidades tecnicas y fomenta la creatividad en estudiantes y aficionados a la electronica. Tambien contribuye al ahorro economico y a la concientizacion sobre la importancia del reciclaje y la economia circular.</p>
+            <ul>
+            <li>Disminuye la generacion de residuos electronicos.</li>
+            <li>Reduce el impacto ambiental y la contaminacion.</li>
+            <li>Favorece el aprendizaje tecnico y experimental.</li>
+            <li>Promueve una cultura de reutilizacion y sostenibilidad.</li>
+<a href="	MasInformacion.html" class="btn btn-success btn-lg mt-2">Mas informacion--></a>
+        </ul>
+        <img src="https://www.residuosprofesional.com/wp-content/uploads/2021/04/reparaci%C3%B3n-raee-21042021.jpg" alt="Reutilizacion electronica">
+    </section>
+
+    <section id="materiales" class="section-box">
+        <h2>Materiales reutilizables</h2>
+        <ul class="list-group list-group-flush">
+            <li class="list-group-item bg-dark text-light">Resistencias</li>
+            <li class="list-group-item bg-dark text-light">Condensadores</li>
+            <li class="list-group-item bg-dark text-light">Transistores</li>
+            <li class="list-group-item bg-dark text-light">Microchips</li>
+            <li class="list-group-item bg-dark text-light">Conectores</li>
+            <li class="list-group-item bg-dark text-light">Sensores y modulos</li>
+        </ul>
+        <img src="https://www.flexbot.es/wp-content/uploads/2019/04/reciclar-componentes-electr%C3%B3nicos.jpg" alt="Componentes electronicos">
+    </section>
+
+    <section id="herramientas" class="section-box">
+        <h2>Herramientas necesarias</h2>
+        <div class="row">
+            <div class="col-md-6">
+                <ul>
+                    <li>Pinzas de precision</li>
+                    <li>Cautin y estano</li>
+                    <li>Extractor de soldadura</li>
+                    <li>Multimetro digital</li>
+                </ul>
+            </div>
+            <div class="col-md-6">
+                <img src="https://www.hp.com/content/dam/sites/worldwide/sustainable-impact/learning-hub/Reciclar%20casi%20todo%202.png" alt="Herramientas electronicas">
+            </div>
+        </div>
+    </section>
+
+    <section id="guia" class="section-box text-center">
+        <h2>Guia rapida</h2>
+        <p>Inspecciona las placas, identifica componentes utiles, retiralos con cuidado y clasificalos correctamente para futuros proyectos electronicos.</p>
+        <a href="Guia.html" class="btn btn-success btn-lg mt-2">Ver Guia Completa</a>
+       <a href="Contactanos.html" class="btn btn-success btn-lg mt-2">Contactanos</a>
+    </section>
+
+</div>
+
+<footer class="text-center text-secondary py-4">
+    <small>Proyecto educativo · Reutilizacion de Componentes Electronicos</small>
+</footer>
+
+</body>
+</html>
